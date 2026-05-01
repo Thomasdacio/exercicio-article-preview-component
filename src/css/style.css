@@ -1,0 +1,126 @@
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--Light-Grayish-Blue);
+}
+
+/* <----- CONTAINER -----> */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--white);
+    max-width: 73rem;
+    width: 100%;
+    border-radius: 1rem;
+    position: relative;
+}
+
+/* <----- IMAGEM -----> */
+
+.imagem {
+    max-width: 28rem;
+    height: 28rem;
+    width: 100%;
+    border-radius: 1rem 0 0 1rem;
+}
+
+/* <----- INFORMAÇÕES -----> */
+
+.conteudo-texto {
+    padding: 0rem 4rem;
+}
+
+.conteudo-texto h1 {
+    color: var(--Very-Dark-Grayish-Blue);
+    margin-bottom: 1.5rem;
+}
+
+.conteudo-texto p {
+    color: var(--Desaturated-Dark-Blue);
+    font-size: 1.36rem;
+    line-height: 2rem;
+    margin-bottom: 2rem;
+}
+
+.informacoes-pessoais {
+    display: flex;
+    position: relative;
+}
+
+.informacoes-pessoais .avatar {
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+}
+
+.informacoes-pessoais .informacoes-texto {
+    margin-left: 1.55rem;
+}
+
+.informacoes-pessoais .informacoes-texto h2 {
+    color: var(--Very-Dark-Grayish-Blue);
+    font-size: 1.35rem;
+}
+
+.informacoes-pessoais a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: 0;
+    color: var(--Desaturated-Dark-Blue);
+    background-color: var(--Light-Grayish-Blue);
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+}
+
+.informacoes-pessoais .clicado {
+    background-color: var(--Desaturated-Dark-Blue);
+    color: var(--white);
+}
+
+/* <----- BALÃO DE COMPARTILHAMENTO -----> */
+
+.compartilhamento {
+    display: none;
+    background-color: var(--Very-Dark-Grayish-Blue);
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    min-width: 20rem;
+    height: 5rem;
+    gap: 1rem;
+    right: -1rem;
+    bottom: 10.5rem;
+    transform: translateX(5rem);
+    border-radius: 1.2rem;
+    padding: 0 3.5rem;
+}
+
+.compartilhamento.ativo {
+    display: flex;
+}
+
+.compartilhamento::after {
+    content: "";
+    width: 2rem;
+    height: 2rem;
+    display: block;
+    background-color: var(--Very-Dark-Grayish-Blue);
+    transform: rotate(45deg);
+    position: absolute;
+    bottom: -1rem;
+}
+
+.compartilhamento span {
+    font-size: 1.2rem;
+    color: var(--Grayish-Blue);
+    text-transform: uppercase;
+    letter-spacing: .5rem;
+    padding-right: .5rem;
+}

@@ -1,36 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-  
+  <link rel="stylesheet" href="/src/css/reset.css">
+  <link rel="stylesheet" href="/src/css/variables.css">
+  <link rel="stylesheet" href="/src/css/style.css">
+  <link rel="stylesheet" href="/src/css/responsive.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
   <title>Frontend Mentor | Article preview component</title>
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
 </head>
+
 <body>
+  <main>
+    <section class="container">
 
-  Shift the overall look and feel by adding these wonderful 
-  touches to furniture in your home
+      <img src="/src/images/drawers.jpg" alt="Imagem de um móvel com porta retrato e vaso de planta em cima"
+        class="imagem">
 
-  Ever been in a room and felt like something was missing? Perhaps 
-  it felt slightly bare and uninviting. I’ve got some simple tips 
-  to help you make any room feel complete.
+      <div class="conteudo-texto">
 
-  Michelle Appleton
-  28 Jun 2020
+        <h1 class="titulo">Shift the overall look and feel by adding these wonderful
+          touches to furniture in your home</h1>
 
-  Share
-  
-  <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer>
+        <p class="descricao">Ever been in a room and felt like something was missing? Perhaps
+          it felt slightly bare and uninviting. I’ve got some simple tips
+          to help you make any room feel complete.</p>
+
+        <div class="informacoes-pessoais">
+
+          <img src="/src/images/avatar-michelle.jpg" alt="Avatar de perfil" class="avatar">
+
+          <div class="informacoes-texto">
+            <h2 class="nome">Michelle Appleton</h2>
+            <p class="data-publicacao">28 Jun 2020</p>
+          </div>
+
+          <a href="#" id="botao-compartilhar">
+            <svg xmlns="http://www.w3.org/2000/svg" width="15" height="13">
+              <path fill="currentColor"
+                d="M15 6.495L8.766.014V3.88H7.441C3.33 3.88 0 7.039 0 10.936v2.049l.589-.612C2.59 10.294 5.422 9.11 8.39 9.11h.375v3.867L15 6.495z" />
+            </svg>
+          </a>
+
+        </div>
+
+        <div class="compartilhamento" id="balao-compartilhar">
+          <span>share</span>
+          <a href="#" class="facebook">
+            <img src="/src/images/icon-facebook.svg" alt="Ícone facebook">
+          </a>
+          <a href="#" class="twitter">
+            <img src="/src/images/icon-twitter.svg" alt="Ícone twitter">
+          </a>
+          <a href="#" class="pinterest">
+            <img src="/src/images/icon-pinterest.svg" alt="Ícone pinterest">
+          </a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="/src/js/main.js"></script>
 </body>
+
 </html>

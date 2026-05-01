@@ -1,0 +1,65 @@
+@media (max-width: 782px) {
+
+    /* <----- CONTAINER -----> */
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        max-width: 32.5rem;
+    }
+
+    /* <----- IMAGEM -----> */
+
+    .imagem {
+        max-width: 40rem;
+        max-height: 20rem;
+        border-radius: 1rem 1rem 0 0;
+    }
+
+    /* <----- INFORMAÇÕES -----> */
+
+    .conteudo-texto {
+        padding: 0 3rem;
+    }
+
+    .conteudo-texto h1 {
+        font-size: 1.65rem;
+        margin-top: 3.5rem;
+    }
+
+    .conteudo-texto p {
+        margin-bottom: 3rem;
+    }
+
+    .informacoes-pessoais a {
+        position: absolute;
+        z-index: 10;
+        bottom: 4rem;
+    }
+
+    /* <----- BALÃO DE COMPARTILHAMENTO -----> */
+    
+    .compartilhamento {
+        width: 100%;
+        transform: translate(0, -1rem);
+        padding: 0;
+        right: 0;
+        bottom: 0;
+        height: 8rem;
+        border-radius: 0 0 1rem 1rem;
+    }
+
+    .compartilhamento::after {
+        display: none;
+    }
+
+    .compartilhamento span {
+        font-size: 1.4rem;
+        transform: translatex(-4rem);
+    }
+
+    .compartilhamento a {
+        transform: translatex(-4rem);
+        padding-right: .5rem;
+    }
+}
